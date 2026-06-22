@@ -1,0 +1,12 @@
+# Backend
+travel-booking-backend/target/
+travel-booking-backend/.idea/
+travel-booking-backend/*.iml
+
+# Frontend
+travel-booking-frontend/node_modules/
+travel-booking-frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
